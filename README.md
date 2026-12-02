@@ -21,7 +21,7 @@ GNU binutils. See [GHIDRA-RARE.md](GHIDRA-RARE.md) for what was tested and the r
 ## Installation
 
 * Download the zip for your Ghidra version from the fork's
-  [Releases](https://github.com/aleph-void/ghidra-h8-300/releases) page and install it with
+  [Releases](https://github.com/aleph-void/AV-Ghidra-SLEIGH-Hitachi-H8/releases) page and install it with
   `File -> Install Extensions...`, or
 * build it: `GHIDRA_INSTALL_DIR=/path/to/ghidra gradle buildExtension` (Ghidra 12.1.3, 12.1.4
   and 12.2 are tested) and install the resulting `dist/ghidra_*_H8.zip` the same way.
